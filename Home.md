@@ -8,6 +8,6 @@ Please feel free to browse our wiki and discover just how much work and effort w
 
 [Here](https://msmailarielac-my.sharepoint.com/:x:/g/personal/rashi_pachino_msmail_ariel_ac_il/EdT743A63AxCrWr8ShJkOboBtsMIhoKkvIxa7gIx4gbi_g?e=SNVCsa) is a link to the excel spreadsheet which compares the runtime of our functions in this assignment, to the runtime of the functions in our last assignment (Assignment 2). 
 
-GUI for presenting a graph:
+GUI for presenting a graph (Graph A5):
 
 ![Screen Shot 2021-12-28 at 2 46 33 PM](https://user-images.githubusercontent.com/93292627/147572923-30d43a8d-9993-4e0a-866c-a3cd78dac587.png)
