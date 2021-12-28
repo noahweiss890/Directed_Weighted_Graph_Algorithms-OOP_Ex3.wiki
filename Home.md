@@ -6,7 +6,9 @@ Please feel free to browse our wiki and discover just how much work and effort w
 
 
 
-[Here](https://msmailarielac-my.sharepoint.com/:w:/g/personal/noah_weiss_msmail_ariel_ac_il/EcY2kRKcGL9DqiAK4iHAmUYBUJ3Eoa1tyTfaGUSDMCvUHg?e=prrIso) is a link to the excel spreadsheet which compares the runtime of our functions in this assignment, to the runtime of the functions in our last assignment (OOP_Ex2). 
+[Here](https://msmailarielac-my.sharepoint.com/:w:/g/personal/noah_weiss_msmail_ariel_ac_il/EcY2kRKcGL9DqiAK4iHAmUYBUJ3Eoa1tyTfaGUSDMCvUHg?e=prrIso) is a link to the word document which compares the runtime of our functions in this assignment, to the runtime of the functions in our last assignment (OOP_Ex2) using matplotlib.
+
+ 
 (Tech-info of the computer that ran these functions: macOS Catalina (v. 10.15.7), MacBook Air, Processor 1.6 GHz Dual-Core Intel Core i5, Memory 8 GB 1600 MHz DDR3)
 
 GUI for presenting a graph (Graph A5):
